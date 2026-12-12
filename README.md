@@ -18,6 +18,16 @@ Customer churn costs a bank revenue, and keeping a customer is cheaper than acqu
   - Source: ...
  
 ## Approach
+
+| Step | Details |
+| :--- | :--- |
+| **1. Business Case** | Reduce customer churn and protect deposit and fee revenue. |
+| **2. Stakeholders** | **Retention** (proactive outreach to at-risk accounts), **Marketing** (segmentation & cross-sell campaigns), and **Product** (fixing digital banking & fee friction). |
+| **3. Measurement Plan** | Track overall churn rate, segment churn rate, churned customer count, and segment size. |
+| **4. Data Preparation** | Checked for duplicates, blanks, and impossible values; created helper columns (`AgeBand`, `BalanceStatus`, `CreditBand`, `ChurnStatus`, `ProductsHeld`, `MemberStatus`, `CardStatus`). |
+| **5. Data Structure** | One row per customer covering demographic, financial, and behavioral fields; churn rate is calculated as the average of `Exited`. |
+| **6. Analysis & Visuals** | PivotTables feed the dynamic KPI cards, charts, heatmap, and interactive slicers. |
+
 **1. Business Case:** reduce churn and protect revenue.
   
 **2. Stakeholders:** 
