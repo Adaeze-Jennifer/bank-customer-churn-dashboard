@@ -8,22 +8,22 @@ Customer churn costs a bank revenue, and keeping a customer is cheaper than acqu
 - Which customer segment churn the most?
 - Where should the bank act first?
 
-  ## Tools
+## Tools
   Microsoft Excel: PivotTables, PivotCharts, slicers, conditional formatting, ```GetPIVOTDATA```.
 
-  ## Dataset
+## Dataset
   - 10,000 customers, one row per customer
   - Fields: CustomerId, Surname, CreditScore, Geography, Gender, Age, Tenure, Balance, NumOfProducts, HasCrCard, IsActiveMember, EstimatedSalary, Exited
   - Target: ```Exited```(1=left, 0=stayed)
   - Source: ...
  
-  ## Approach
-  **1. Business Case:** reduce churn and protect revenue.
+## Approach
+**1. Business Case:** reduce churn and protect revenue.
   
-  **2. Stakeholders:**
-    _Retention:_ Targets at-risk, high-value account holders for proactive outreach.
-    _Marketing:_ Improves segmentation and cross-sell campaigns to boost product stickiness.
-    _Product:_ Fixes friction in digital banking features and fee structures driving closures.
+**2. Stakeholders:**
+ _Retention:_ Targets at-risk, high-value account holders for proactive outreach.
+ _Marketing:_ Improves segmentation and cross-sell campaigns to boost product stickiness.
+ _Product:_ Fixes friction in digital banking features and fee structures driving closures.
   
 **3. Measurement plan:** churn rate overall and by segment, churned customer count, and segment size.
 
