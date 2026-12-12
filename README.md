@@ -44,6 +44,11 @@ Customer churn costs a bank revenue, and keeping a customer is cheaper than acqu
 - Investigate why **Germany** churns more (service, pricing or competition), since the pattern holds across age groups.
 
 ## Limitations
+> [!NOTE]
+> * **Product granularity:** The dataset tracks product count rather than specific product types, so product recommendations should be validated with internal banking data.
+> * **Sample size caveat:** Customers with 3–4 products churn at 82.71%–100%, but represent a small group (326 customers)—treat as a secondary signal rather than a primary target.
+> * **Correlation vs. causation:** This is a practice dataset; findings highlight statistical associations rather than proven causes.
+
 - The dataset gives the number of products, not their type, so the product recommendation should be confirmed with the business.
 - Customers with 3 or 4 products churn at 82.71% and 100%, but this group is small (326 customers), so treat it as a warning signal, not a main target.
 - This is a practice dataset. Findings show associations, not causes.
