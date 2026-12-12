@@ -19,14 +19,15 @@ Customer churn costs a bank revenue, and keeping a customer is cheaper than acqu
  
 ## Approach
 
+
 | Step | Details |
 | :--- | :--- |
-| **Business Case** | Reduce customer churn and protect deposit and fee revenue. |
+| **Business&nbsp;Case** | Reduce customer churn and protect deposit and fee revenue. |
 | **Stakeholders** | **Retention** (proactive outreach to at-risk accounts), **Marketing** (segmentation & cross-sell campaigns), and **Product** (fixing digital banking & fee friction). |
-| **Measurement Plan** | Track overall churn rate, segment churn rate, churned customer count, and segment size. |
-| **Data Preparation** | Checked for duplicates, blanks, and impossible values; created helper columns (`AgeBand`, `BalanceStatus`, `CreditBand`, `ChurnStatus`, `ProductsHeld`, `MemberStatus`, `CardStatus`). |
-| **Data Structure** | One row per customer covering demographic, financial, and behavioral fields; churn rate is calculated as the average of `Exited`. |
-| **Analysis & Visuals** | PivotTables feed the dynamic KPI cards, charts, heatmap, and interactive slicers. |
+| **Measurement&nbsp;Plan** | Track overall churn rate, segment churn rate, churned customer count, and segment size. |
+| **Data&nbsp;Preparation** | Checked for duplicates, blanks, and impossible values; created helper columns (`AgeBand`, `BalanceStatus`, `CreditBand`, `ChurnStatus`, `ProductsHeld`, `MemberStatus`, `CardStatus`). |
+| **Data&nbsp;Structure** | One row per customer covering demographic, financial, and behavioral fields; churn rate is calculated as the average of `Exited`. |
+| **Analysis&nbsp;&&nbsp;Visuals** | PivotTables feed the dynamic KPI cards, charts, heatmap, and interactive slicers. |
 
 ## Key Analytical Insights
 - Overall churn is **20.37%** (2,037 of 10,000 customers).
