@@ -17,8 +17,7 @@ Customer churn costs a bank revenue, and keeping a customer is cheaper than acqu
   - Target: ```Exited```(1=left, 0=stayed)
   - Source: ...
  
-## Approach
-
+## Project Scope & Methodology
 
 | Step | Details |
 | :--- | :--- |
