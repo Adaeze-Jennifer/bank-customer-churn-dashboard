@@ -21,8 +21,11 @@ Customer churn costs a bank revenue, and keeping a customer is cheaper than acqu
 **1. Business Case:** reduce churn and protect revenue.
   
 **2. Stakeholders:**
+
  _Retention:_ Targets at-risk, high-value account holders for proactive outreach.
- _Marketing:_ Improves segmentation and cross-sell campaigns to boost product stickiness.
+ 
+ _Marketing:_ Improves segmentation and cross-sell campaigns to boost product stickiness.\
+ 
  _Product:_ Fixes friction in digital banking features and fee structures driving closures.
   
 **3. Measurement plan:** churn rate overall and by segment, churned customer count, and segment size.
