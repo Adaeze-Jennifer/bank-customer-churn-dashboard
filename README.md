@@ -20,7 +20,7 @@ Customer churn costs a bank revenue, and keeping a customer is cheaper than acqu
 ## Approach
 
 
-| # | Step | Details |
+**| Step | Details |**
 | :--- | :--- | :--- |
 | **Business Case** | Reduce customer churn and protect deposit and fee revenue. |
 | **Stakeholders** | **Retention** (proactive outreach to at-risk accounts), **Marketing** (segmentation & cross-sell campaigns), and **Product** (fixing digital banking & fee friction). |
