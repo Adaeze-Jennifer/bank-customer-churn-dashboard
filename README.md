@@ -1,6 +1,15 @@
-# 🏦Bank Customer Churn Dashboard (Excel)
-## Project Overview 
+# Bank Customer Churn Dashboard | Excel 📊
 An interactive Excel dashboard that analyses 10,000 bank customers to find who is leaving and why, built with PivotTables, slicers and a country-by-age heatmap.
+
+## 📌Highlight
+
+- **Overall churn:** **20.37%**, or **2,037** of 10,000 customers.
+- **Germany stands out:** **32.44%** churn, about double France (16.15%) and Spain (16.67%). It is higher in every age band, so age does not explain it.
+- **Churn peaks at ages 50-59:** **56.04%**. German customers in this band reach 70.04%.
+- **Single-product customers** make up about **69%** of all churn. Customers with 2 products churn at only 7.58%.
+- **Inactive members** churn at **26.85%**, against 14.27% for active ones.
+
+**Tools:** Microsoft Excel (PivotTables, PivotCharts, slicers, conditional formatting, `GETPIVOTDATA`).
 
 ##  Business Problem
 Customer churn costs a bank revenue, and keeping a customer is cheaper than acquiring a new one. This project answers three questions for a retention team:
