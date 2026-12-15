@@ -9,22 +9,14 @@ An interactive Excel dashboard that analyses 10,000 bank customers to find who i
 - **Single-product customers** make up about **69%** of all churn. Customers with 2 products churn at only 7.58%.
 - **Inactive members** churn at **26.85%**, against 14.27% for active ones.
 
-**Tools:** Microsoft Excel (PivotTables, PivotCharts, slicers, conditional formatting, `GETPIVOTDATA`).
+## 🛠Tools
+**`Microsoft Excel:`** PivotTables, PivotCharts, slicers, conditional formatting, `GetPIVOTDATA`.
 
-##  Business Problem
+## ❓Business Problem
 Customer churn costs a bank revenue, and keeping a customer is cheaper than acquiring a new one. This project answers three questions for a retention team:
 - How many customers are leaving and at what rate?
 - Which customer segment churn the most?
 - Where should the bank act first?
-
-## Tools
-  Microsoft Excel: PivotTables, PivotCharts, slicers, conditional formatting, ```GetPIVOTDATA```.
-
-## Dataset
-  - 10,000 customers, one row per customer
-  - Fields: CustomerId, Surname, CreditScore, Geography, Gender, Age, Tenure, Balance, NumOfProducts, HasCrCard, IsActiveMember, EstimatedSalary, Exited
-  - Target: ```Exited```(1=left, 0=stayed)
-  - Source: ...
  
 ## Project Scope & Methodology
 
