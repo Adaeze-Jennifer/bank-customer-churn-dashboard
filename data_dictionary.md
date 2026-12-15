@@ -27,7 +27,7 @@ This document defines the original dataset fields and engineered helper columns 
 | **`AgeBand`** | Categorizes customers into age brackets for demographic analysis |
 | **`BalanceStatus`** | Flags whether the customer holds a zero or positive account balance |
 | **`CreditBand`** | Groups `CreditScore` into credit tier segments |
-| **`ChurnStatus`** | Readable label for `Exited` (`Churned` vs. `Retained`) |
-| **`ProductsHeld`** | Formatted categorical label for product count (`1 Product`, `2 Products`, etc.) |
+| **`ChurnStatus`** | Readable label for `Exited` (`Churned` vs. `Stayed`) |
+| **`ProductsHeld`** | Formatted categorical label for product count (`1-Product`, `2-Products`, etc.) |
 | **`MemberStatus`** | Readable label for `IsActiveMember` (`Active` vs. `Inactive`) |
 | **`CardStatus`** | Readable label for `HasCrCard` (`Has Card` vs. `No Card`) |
