@@ -1,6 +1,8 @@
 # Bank Customer Churn Dashboard | Excel 📊
 An interactive Excel dashboard that analyses 10,000 bank customers to find who is leaving and why, built with PivotTables, slicers and a country-by-age heatmap.
 
+![Dashboard](images/bank_customer_churn_dashboard.png)
+
 ## 📌Highlight
 - **Overall churn:** **20.37%**, or **2,037** of 10,000 customers.
 - **Germany stands out:** **32.44%** churn, about double France (16.15%) and Spain (16.67%). It is higher in every age band, so age does not explain it.
