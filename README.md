@@ -32,7 +32,7 @@ Customer churn costs a bank revenue, and keeping a customer is cheaper than acqu
 - 10,000 customers, one row per customer
 - **Fields:** `CustomerId`, `Surname`, `CreditScore`, `Geography`, `Gender`, `Age`, `Tenure`, `Balance`, `NumOfProducts`, `HasCrCard`, `IsActiveMember`, `EstimatedSalary`, `Exited`
 - **Target:** `Exited` (1=left, 0=stayed)
-- Source: Add the source link here.
+- **Source:** Add the source link here.
 
 ## 📈Key Analytical Insights
 - Overall churn is **20.37%** (2,037 of 10,000 customers).
