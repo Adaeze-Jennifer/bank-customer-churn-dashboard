@@ -67,12 +67,25 @@ Customer churn costs a bank revenue, and keeping a customer is cheaper than acqu
 - Button slicers for card status, credit band and balance status
 - Custom slicer styling to match the dashboard theme
 
+## 📂 Repository Structure
+
+```text
+├── images/
+│   └── bank_customer_churn_dashboard.png
+├── project files/
+│   └── bank_customer_churn_analysis.xlsx
+├── data_dictionary.md
+└── README.md
+```
+
 ## 📒 Project Files
-|           File           |                     Description                    |
-|:-------------------------|:---------------------------------------------------|
-| Bank_Churn.xlsx          | Workbook with the data, pivot tables and dashboard |
-| bank_churn_dashboard.png | Dashboard screenshot                               |
-| Bank_Churn_Summary.pdf   | Dashboard and stakeholder summary                  |
+
+| File / Folder | Description |
+| :--- | :--- |
+| [**bank_customer_churn_analysis.xlsx**](https://github.com/Adaeze-Jennifer/bank-customer-churn-excel-dashboard/blob/main/project%20files/bank_customer_churn_analysis.xlsx) | Complete Excel workbook containing the cleaned data, engineered helper columns, PivotTables, and interactive dashboard. |
+| [**bank_customer_churn_dashboard.png**](https://github.com/Adaeze-Jennifer/bank-customer-churn-excel-dashboard/blob/main/images/bank_customer_churn_dashboard.png) | High-resolution snapshot of the final interactive Excel dashboard. |
+| [**data_dictionary.md**](https://github.com/Adaeze-Jennifer/bank-customer-churn-excel-dashboard/blob/main/data_dictionary.md) | Documentation of all 13 original dataset fields and 7 engineered helper columns. |
+| [**README.md**](https://github.com/Adaeze-Jennifer/bank-customer-churn-excel-dashboard/blob/main/README.md) | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 ### 👤 Contact & Connection
 > **Name** Adaeze Jennifer Onuigbo
@@ -83,4 +96,3 @@ Customer churn costs a bank revenue, and keeping a customer is cheaper than acqu
 
 
 [↑ Back to Top](#top)
-      
