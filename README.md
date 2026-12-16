@@ -1,4 +1,4 @@
-# Bank Customer Churn Dashboard | Excel 📊
+# Bank Churn Customer Dashboard | Excel 📊
 An interactive Excel dashboard that analyses 10,000 bank customers to find who is leaving and why, built with PivotTables, slicers and a country-by-age heatmap.
 
 ![Dashboard](images/bank_customer_churn_dashboard.png)
