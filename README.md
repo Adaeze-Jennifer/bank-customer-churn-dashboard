@@ -74,8 +74,8 @@ Customer churn costs a bank revenue, and keeping a customer is cheaper than acqu
 │   └── bank_customer_churn_dashboard.png
 ├── project files/
 │   └── bank_customer_churn_analysis.xlsx
-├── data_dictionary.md
-└── README.md
+├── README.md
+└── data_dictionary.md
 ```
 
 ## 📒 Project Files
