@@ -1,4 +1,4 @@
-# Data Dictionary — Bank Customer Churn Analysis
+# Data Dictionary — Bank Churn Customer Analysis
 
 This document defines the original dataset fields and engineered helper columns used in the **Bank Customer Churn** analysis (`10,000` customer records).
 
