@@ -1,7 +1,7 @@
 # Bank Churn Customer Dashboard | Excel 📊
 An interactive Excel dashboard that analyses 10,000 bank customers to find who is leaving and why, built with PivotTables, slicers and a country-by-age heatmap.
 
-![Dashboard](images/bank_churn_customer_dashboard.png)
+![Dashboard](images/bank_customer_churn_dashboard.png)
 
 ## 📌Highlight
 - **Overall churn:** **20.37%**, or **2,037** of 10,000 customers.
@@ -82,9 +82,9 @@ Customer churn costs a bank revenue, and keeping a customer is cheaper than acqu
 
 | File / Folder | Description |
 | :--- | :--- |
-| [**bank_churn_customer_analysis.xlsx**](https://github.com/Adaeze-Jennifer/bank-churn-customer-dashboard/blob/main/project%20files/bank_churn_customer_analysis.xlsx) | Complete Excel workbook containing the cleaned data, engineered helper columns, PivotTables, and interactive dashboard. |
-| [**bank_customer_churn_dashboard.png**](https://github.com/Adaeze-Jennifer/bank-churn-customer-dashboard/blob/main/images/bank_churn_customer_dashboard.png) | High-resolution snapshot of the final interactive Excel dashboard. |
-| [**data_dictionary.md**](https://github.com/Adaeze-Jennifer/bank-churn-customer-dashboard/blob/main/data_dictionary.md) | Documentation of all 13 original dataset fields and 7 engineered helper columns. |
+| [**bank_customer_churn_analysis.xlsx**](https://github.com/Adaeze-Jennifer/bank-customer-churn-dashboard/blob/main/project%20files/bank_customer_churn_analysis.xlsx) | Complete Excel workbook containing the cleaned data, engineered helper columns, PivotTables, and interactive dashboard. |
+| [**bank_customer_churn_dashboard.png**](https://github.com/Adaeze-Jennifer/bank-customer-churn-dashboard/blob/main/images/bank_customer_churn_dashboard.png) | High-resolution snapshot of the final interactive Excel dashboard. |
+| [**data_dictionary.md**](https://github.com/Adaeze-Jennifer/bank-customer-churn-dashboard/blob/main/data_dictionary.md) | Documentation of all 13 original dataset fields and 7 engineered helper columns. |
 | [**README.md**](#top) | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 ### 👤 Contact & Connection
